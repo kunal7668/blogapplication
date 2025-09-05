@@ -1,0 +1,16 @@
+.add-to-cart-btn {
+    background-color: #5cb85c; /* Green color */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px; /* Add some space above the button */
+}
+
+.add-to-cart-btn:hover {
+    background-color: #4cae4c;
+}
+
